@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #f0f2f5;
+            padding: 30px;
+        }
+        .resume-container {
+            width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 26px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+        td {
+            padding: 10px;
+            border: 2px solid #aea5a5;
+            vertical-align: middle;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin: 30px 0 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #3498db;
+        }
+        .info-label {
+            width: 100px;
+            font-weight: bold;
+            color: #555;
+        }
+        /* 照片容器，去掉背景和边框，撑满单元格 */
+        .photo-area {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            border: none;
+            background-color: transparent;
+        }
+        /* 照片自适应，不变形 */
+        .photo-area img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- 1. 简历大标题 -->
+        <h1>个人简历</h1>
+
+        <!-- 2. 基本信息栏：照片和单元格边框齐平，去掉左边横线 -->
+        <table>
+            <tr>
+                <td class="info-label">姓名：</td>
+                <td>林世涛</td>
+                <!-- 照片单元格：占5行，撑满高度 -->
+                <td rowspan="5" style="width:150px; padding:0;">
+                    <div class="photo-area">
+                        <img src="22.jpg">
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td class="info-label">性别：</td>
+                <td>男</td>
+            </tr>
+            <tr>
+                <td class="info-label">年龄：</td>
+                <td>20岁</td>
+            </tr>
+            <tr>
+                <td class="info-label">手机：</td>
+                <td>13812345678</td>
+            </tr>
+            <tr>
+                <td class="info-label">联系方式：</td>
+                <td>linemail.com</td>
+            </tr>
+        </table>
+
+        <!-- 3. 教育背景 -->
+        <div class="section-title">3. 教育背景</div>
+        <table>
+            <tr>
+                <td class="info-label">高中：</td>
+                <td>雷州市第一中学 | 2022.09 - 2025.06</td>
+            </tr>
+            <tr>
+                <td class="info-label">大学：</td>
+                <td>野鸡大学 | 计算机专业 | 本科 | 2025.09 - 2029.06</td>
+            </tr>
+        </table>
+
+        <!-- 4. 专业技能 -->
+        <div class="section-title">4. 专业技能</div>
+        <table>
+            <tr>
+                <td>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li>熟练掌握pr.ps基础，熟悉 ES6+ 语法</li>
+                        <li>熟练使用无人机照相机电影拍摄技术</li>
+                        <li>了解AE,二维动画，UI设计</li>
+                        <li>熟悉pr，ps，AE,版本控制工具的使用</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+        <!-- 5. 项目经历 -->
+        <div class="section-title">5. 项目经历</div>
+        <table>
+            <tr>
+                <td style="font-weight: bold;">项目名称：甄嬛传电视剧拍摄</td>
+            </tr>
+            <tr>
+                <td>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li>项目时间：2023.03 - 2023.06</li>
+                        <li>项目职责：负责背景布局、演员表情适配、剧情开发</li>
+                        <li>项目成果：实现了很多很多流量页面加载一度瘫痪</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+        <!-- 6. 自我评价 -->
+        <div class="section-title">6. 自我评价</div>
+        <table>
+            <tr>
+                <td style="line-height: 1.8;">
+                    热爱电影拍摄，具备良好的心里和学习能力，能够快速掌握新技术；工作认真负责，有良好的团队协作意识，能够积极配合团队完成任务。
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
